@@ -1,0 +1,422 @@
+[
+  {
+    "trial_index": 1,
+    "block": 1,
+    "trial_in_block": 1,
+    "audio_A": "stimuli/4a1a3db680735bb782c02fb0.wav",
+    "audio_B": "stimuli/8422bee3ff0a9a0ea994b5b7.wav"
+  },
+  {
+    "trial_index": 2,
+    "block": 1,
+    "trial_in_block": 2,
+    "audio_A": "stimuli/cbc06969a613a05ee149f15b.wav",
+    "audio_B": "stimuli/2144c86b4ed0351e468f0f97.wav"
+  },
+  {
+    "trial_index": 3,
+    "block": 1,
+    "trial_in_block": 3,
+    "audio_A": "stimuli/7d7383724d2dbc61e6f4f4a2.wav",
+    "audio_B": "stimuli/395b69124cef065e3b90883e.wav"
+  },
+  {
+    "trial_index": 4,
+    "block": 1,
+    "trial_in_block": 4,
+    "audio_A": "stimuli/edb51c4a6d2a964dcfaa9ccb.wav",
+    "audio_B": "stimuli/e0320c1e9a801bed60339e2a.wav"
+  },
+  {
+    "trial_index": 5,
+    "block": 1,
+    "trial_in_block": 5,
+    "audio_A": "stimuli/7d8fcf23887a67d17a058409.wav",
+    "audio_B": "stimuli/41c1eb1a89ea4a9ff809b9da.wav"
+  },
+  {
+    "trial_index": 6,
+    "block": 1,
+    "trial_in_block": 6,
+    "audio_A": "stimuli/69b1f3e6289fe38cacf71677.wav",
+    "audio_B": "stimuli/132122cab8059e15248c16e3.wav"
+  },
+  {
+    "trial_index": 7,
+    "block": 1,
+    "trial_in_block": 7,
+    "audio_A": "stimuli/c7c0eeaf4298a2c66f11523f.wav",
+    "audio_B": "stimuli/5aa2bd9ac9b03b18e241f0b7.wav"
+  },
+  {
+    "trial_index": 8,
+    "block": 1,
+    "trial_in_block": 8,
+    "audio_A": "stimuli/c7ec283fdb9d49cc0b841e90.wav",
+    "audio_B": "stimuli/dbcbe9c952b6dab44ee76cb3.wav"
+  },
+  {
+    "trial_index": 9,
+    "block": 1,
+    "trial_in_block": 9,
+    "audio_A": "stimuli/6fba91d17d14acf88cd8a4bd.wav",
+    "audio_B": "stimuli/c148a1b60c8865bc1448c4ec.wav"
+  },
+  {
+    "trial_index": 10,
+    "block": 1,
+    "trial_in_block": 10,
+    "audio_A": "stimuli/8c26d08f93caaa2d32a97493.wav",
+    "audio_B": "stimuli/1e6a4c135bc86fc98e57689b.wav"
+  },
+  {
+    "trial_index": 11,
+    "block": 1,
+    "trial_in_block": 11,
+    "audio_A": "stimuli/41050a9ba534b69269660428.wav",
+    "audio_B": "stimuli/18e0d0c51a9d92c17d5ae405.wav"
+  },
+  {
+    "trial_index": 12,
+    "block": 1,
+    "trial_in_block": 12,
+    "audio_A": "stimuli/baddf7dd205db8147207eec1.wav",
+    "audio_B": "stimuli/8cb06a48ce07071e5c8438d3.wav"
+  },
+  {
+    "trial_index": 13,
+    "block": 1,
+    "trial_in_block": 13,
+    "audio_A": "stimuli/be535af5c0ec695c2971caf8.wav",
+    "audio_B": "stimuli/f5331d592051d4fe842223ef.wav"
+  },
+  {
+    "trial_index": 14,
+    "block": 1,
+    "trial_in_block": 14,
+    "audio_A": "stimuli/0a489a3b14cc20437c9f0dda.wav",
+    "audio_B": "stimuli/4a9ba4e47c7f04d5ea767bee.wav"
+  },
+  {
+    "trial_index": 15,
+    "block": 1,
+    "trial_in_block": 15,
+    "audio_A": "stimuli/2a7ce8ba6edca5f50efde9d2.wav",
+    "audio_B": "stimuli/d81fb7587d1b2bfb1a02ec02.wav"
+  },
+  {
+    "trial_index": 16,
+    "block": 1,
+    "trial_in_block": 16,
+    "audio_A": "stimuli/049e48a8ee72dcd81424d666.wav",
+    "audio_B": "stimuli/e80c53d298b7f9ab06fe9543.wav"
+  },
+  {
+    "trial_index": 17,
+    "block": 1,
+    "trial_in_block": 17,
+    "audio_A": "stimuli/c402cc6799f05a51d825839b.wav",
+    "audio_B": "stimuli/bb55b31cbcb970d13344e23e.wav"
+  },
+  {
+    "trial_index": 18,
+    "block": 1,
+    "trial_in_block": 18,
+    "audio_A": "stimuli/8246d5ccb87ea858c5514a99.wav",
+    "audio_B": "stimuli/4170dd71329f59f3d31ced48.wav"
+  },
+  {
+    "trial_index": 19,
+    "block": 1,
+    "trial_in_block": 19,
+    "audio_A": "stimuli/98d47d5737ac5ddb275e15ca.wav",
+    "audio_B": "stimuli/2e14643847551c9d89de80ae.wav"
+  },
+  {
+    "trial_index": 20,
+    "block": 1,
+    "trial_in_block": 20,
+    "audio_A": "stimuli/b503804ff675dc54fba216b3.wav",
+    "audio_B": "stimuli/5a4c56eb717cb6ec84929c40.wav"
+  },
+  {
+    "trial_index": 21,
+    "block": 2,
+    "trial_in_block": 1,
+    "audio_A": "stimuli/d3cdc72d84c2eadb3e66bfab.wav",
+    "audio_B": "stimuli/2ee6415f0b911d7d827e8fdf.wav"
+  },
+  {
+    "trial_index": 22,
+    "block": 2,
+    "trial_in_block": 2,
+    "audio_A": "stimuli/30067b445a9733895c100aa9.wav",
+    "audio_B": "stimuli/d824e38ad41ea9e5dfebdab8.wav"
+  },
+  {
+    "trial_index": 23,
+    "block": 2,
+    "trial_in_block": 3,
+    "audio_A": "stimuli/5488d4444bed541dc7596225.wav",
+    "audio_B": "stimuli/fed1e2c08dca1eb444fa4253.wav"
+  },
+  {
+    "trial_index": 24,
+    "block": 2,
+    "trial_in_block": 4,
+    "audio_A": "stimuli/4616b824f4a83637c4111ce7.wav",
+    "audio_B": "stimuli/abd95580df1de3fd86d562ba.wav"
+  },
+  {
+    "trial_index": 25,
+    "block": 2,
+    "trial_in_block": 5,
+    "audio_A": "stimuli/c4c6fef684702a2a737f5e36.wav",
+    "audio_B": "stimuli/4e97cf49c4dcc3d711fca500.wav"
+  },
+  {
+    "trial_index": 26,
+    "block": 2,
+    "trial_in_block": 6,
+    "audio_A": "stimuli/2b53431df7269fd95080cad2.wav",
+    "audio_B": "stimuli/bfd139af7706f039f6842d58.wav"
+  },
+  {
+    "trial_index": 27,
+    "block": 2,
+    "trial_in_block": 7,
+    "audio_A": "stimuli/3cba91de06998470e393e1e2.wav",
+    "audio_B": "stimuli/228e9d5ea0257fed0d48c128.wav"
+  },
+  {
+    "trial_index": 28,
+    "block": 2,
+    "trial_in_block": 8,
+    "audio_A": "stimuli/9d8723b9bd4496cddb7da606.wav",
+    "audio_B": "stimuli/8330eec9242522f0cb1a6ff5.wav"
+  },
+  {
+    "trial_index": 29,
+    "block": 2,
+    "trial_in_block": 9,
+    "audio_A": "stimuli/84ea679f6daa879b87eee544.wav",
+    "audio_B": "stimuli/7c509751c4540fcbf7c8d524.wav"
+  },
+  {
+    "trial_index": 30,
+    "block": 2,
+    "trial_in_block": 10,
+    "audio_A": "stimuli/562f6ccef9ee219d7dc7e82e.wav",
+    "audio_B": "stimuli/6b9c44a1e8ccfebb2214e25c.wav"
+  },
+  {
+    "trial_index": 31,
+    "block": 2,
+    "trial_in_block": 11,
+    "audio_A": "stimuli/0d857279f9a5b137029f78d6.wav",
+    "audio_B": "stimuli/81980cc16dd1bb48fdf74996.wav"
+  },
+  {
+    "trial_index": 32,
+    "block": 2,
+    "trial_in_block": 12,
+    "audio_A": "stimuli/4ffb49852335c4aa1383e6b8.wav",
+    "audio_B": "stimuli/e6bf9d26497b64cf1e0abd0d.wav"
+  },
+  {
+    "trial_index": 33,
+    "block": 2,
+    "trial_in_block": 13,
+    "audio_A": "stimuli/0e14627b219ce752f96a0e45.wav",
+    "audio_B": "stimuli/0f276f5ddcd4f3cfb3ba7f3a.wav"
+  },
+  {
+    "trial_index": 34,
+    "block": 2,
+    "trial_in_block": 14,
+    "audio_A": "stimuli/26e438f79b4a42cfe8af96c7.wav",
+    "audio_B": "stimuli/63ed8b8f06b24218769df3ac.wav"
+  },
+  {
+    "trial_index": 35,
+    "block": 2,
+    "trial_in_block": 15,
+    "audio_A": "stimuli/f238d430d8c4e9d38bf5aa23.wav",
+    "audio_B": "stimuli/eb26bbd3b8ed464773849ac9.wav"
+  },
+  {
+    "trial_index": 36,
+    "block": 2,
+    "trial_in_block": 16,
+    "audio_A": "stimuli/5551f901773bd3727abc766c.wav",
+    "audio_B": "stimuli/12a1db53c40cb7f3b3ba7b2f.wav"
+  },
+  {
+    "trial_index": 37,
+    "block": 2,
+    "trial_in_block": 17,
+    "audio_A": "stimuli/c865665e6ff4f6ede2274bc0.wav",
+    "audio_B": "stimuli/4690e03d05e1293376b290ae.wav"
+  },
+  {
+    "trial_index": 38,
+    "block": 2,
+    "trial_in_block": 18,
+    "audio_A": "stimuli/b14f90196637f55a20a649f3.wav",
+    "audio_B": "stimuli/22ab39bfbd7a482e3e61a300.wav"
+  },
+  {
+    "trial_index": 39,
+    "block": 2,
+    "trial_in_block": 19,
+    "audio_A": "stimuli/bc84a96df7abc3134564dcb2.wav",
+    "audio_B": "stimuli/f43b0a56c09ad9ebfc76ce37.wav"
+  },
+  {
+    "trial_index": 40,
+    "block": 2,
+    "trial_in_block": 20,
+    "audio_A": "stimuli/4dc43df351aadbbc39ff33ac.wav",
+    "audio_B": "stimuli/3a2bd0531875b79ca997e02e.wav"
+  },
+  {
+    "trial_index": 41,
+    "block": 3,
+    "trial_in_block": 1,
+    "audio_A": "stimuli/c87865cd76841553e29f3072.wav",
+    "audio_B": "stimuli/4556abc165775d172ce29500.wav"
+  },
+  {
+    "trial_index": 42,
+    "block": 3,
+    "trial_in_block": 2,
+    "audio_A": "stimuli/8a791f011606e1efe3caf239.wav",
+    "audio_B": "stimuli/462f2fd161ec873912a7d940.wav"
+  },
+  {
+    "trial_index": 43,
+    "block": 3,
+    "trial_in_block": 3,
+    "audio_A": "stimuli/1723ad255159d77b0e9845b8.wav",
+    "audio_B": "stimuli/8184953c68530f2e8286e673.wav"
+  },
+  {
+    "trial_index": 44,
+    "block": 3,
+    "trial_in_block": 4,
+    "audio_A": "stimuli/49cfed519a52522edb1b4036.wav",
+    "audio_B": "stimuli/74b2e90a5f715089894d7581.wav"
+  },
+  {
+    "trial_index": 45,
+    "block": 3,
+    "trial_in_block": 5,
+    "audio_A": "stimuli/0cd3c64cff913939b55f0c20.wav",
+    "audio_B": "stimuli/c1f08c7b786d78f17b8cfe50.wav"
+  },
+  {
+    "trial_index": 46,
+    "block": 3,
+    "trial_in_block": 6,
+    "audio_A": "stimuli/977db2b23f2c0b54d588ed8b.wav",
+    "audio_B": "stimuli/5c6720ab1871e14a918f6cf0.wav"
+  },
+  {
+    "trial_index": 47,
+    "block": 3,
+    "trial_in_block": 7,
+    "audio_A": "stimuli/7ff36cc80b2bd2e7dace7900.wav",
+    "audio_B": "stimuli/f321e06f25c9e62f25bc5ebf.wav"
+  },
+  {
+    "trial_index": 48,
+    "block": 3,
+    "trial_in_block": 8,
+    "audio_A": "stimuli/416039e4c59e74e8eb078d64.wav",
+    "audio_B": "stimuli/6cda808373cd016912847179.wav"
+  },
+  {
+    "trial_index": 49,
+    "block": 3,
+    "trial_in_block": 9,
+    "audio_A": "stimuli/4f6bd3a88356a508d4a605a9.wav",
+    "audio_B": "stimuli/40e3d5b16893dedaa1fc2fbb.wav"
+  },
+  {
+    "trial_index": 50,
+    "block": 3,
+    "trial_in_block": 10,
+    "audio_A": "stimuli/01ebf74d76f395bf47a80c1c.wav",
+    "audio_B": "stimuli/1b2adb65e60471ed7eee46f9.wav"
+  },
+  {
+    "trial_index": 51,
+    "block": 3,
+    "trial_in_block": 11,
+    "audio_A": "stimuli/f3abdd4c02df4eff8a5021c3.wav",
+    "audio_B": "stimuli/83438cdd4126eea419ef1bf4.wav"
+  },
+  {
+    "trial_index": 52,
+    "block": 3,
+    "trial_in_block": 12,
+    "audio_A": "stimuli/c58384ad1cf1162406973760.wav",
+    "audio_B": "stimuli/c7e67ed9d191385cce464187.wav"
+  },
+  {
+    "trial_index": 53,
+    "block": 3,
+    "trial_in_block": 13,
+    "audio_A": "stimuli/a0c003eae11be51d8b4961fb.wav",
+    "audio_B": "stimuli/cc4aefff10b3e660372abd30.wav"
+  },
+  {
+    "trial_index": 54,
+    "block": 3,
+    "trial_in_block": 14,
+    "audio_A": "stimuli/eafcbaaddb099ac070f11eed.wav",
+    "audio_B": "stimuli/4f975a6287d154994f66c56f.wav"
+  },
+  {
+    "trial_index": 55,
+    "block": 3,
+    "trial_in_block": 15,
+    "audio_A": "stimuli/0be6ecd0e843a4477200aa6a.wav",
+    "audio_B": "stimuli/c0841d708280feaa52f0f130.wav"
+  },
+  {
+    "trial_index": 56,
+    "block": 3,
+    "trial_in_block": 16,
+    "audio_A": "stimuli/60e427e218d2f9fff68fba5e.wav",
+    "audio_B": "stimuli/31e3825febf8fcd8eb750aa5.wav"
+  },
+  {
+    "trial_index": 57,
+    "block": 3,
+    "trial_in_block": 17,
+    "audio_A": "stimuli/17b239a0488bae038b0081ce.wav",
+    "audio_B": "stimuli/c2cd365850b1ed774f19be19.wav"
+  },
+  {
+    "trial_index": 58,
+    "block": 3,
+    "trial_in_block": 18,
+    "audio_A": "stimuli/7aaa3f71bad426731d687770.wav",
+    "audio_B": "stimuli/7ec2670209404165813998cb.wav"
+  },
+  {
+    "trial_index": 59,
+    "block": 3,
+    "trial_in_block": 19,
+    "audio_A": "stimuli/60e1c7c75413df44acaf3996.wav",
+    "audio_B": "stimuli/0579dd621b3142693dd80cbd.wav"
+  },
+  {
+    "trial_index": 60,
+    "block": 3,
+    "trial_in_block": 20,
+    "audio_A": "stimuli/dc4a468ae2906161250e1360.wav",
+    "audio_B": "stimuli/ff226680f8c6fcbb583e2616.wav"
+  }
+]
